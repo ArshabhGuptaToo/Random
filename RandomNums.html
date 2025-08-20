@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Random Numbers</title>
+    </head>
+    <body>
+        <h2>Random Numbers</h2>
+        <p>Generate random numbers!</p>
+        <button onclick="RNG()">Generate</button>
+        <p id="numbers"></p>
+        <script>
+            function RNG()
+            {
+                var i = 0;
+                while (i < 11)
+                {
+                    var number = Math.floor(Math.random() * 1000);
+                    document.write(number + "<br>")
+                    i++;
+                    var a = []
+                    a.append(number)
+                    //document.getElementById("numbers").innerHTML = number + "<br>";
+                }
+            }
+        </script>
+    </body>
+</html>
